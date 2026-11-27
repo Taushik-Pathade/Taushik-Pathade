@@ -33,7 +33,7 @@ Currently focused on building, deploying, and experimenting with real-world AI a
 
 ### 🌐 Connect
 
-- LinkedIn: [Your LinkedIn URL]
+- LinkedIn: https://www.linkedin.com/in/taushik-pathade/
 - Portfolio: [Your Portfolio URL]
 
 ---
